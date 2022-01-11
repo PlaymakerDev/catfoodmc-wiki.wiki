@@ -2,3 +2,5 @@
 - [[Home]]
 - [[Download]]
 - [[Plugins]]
+# Server Resource
+- Coming soon
