@@ -1,6 +1,6 @@
 # User Manual
 - [[Home]]
-- [[Download]]
+- [[Download and Installation]]
 - [[Plugins]]
 # Server Resource
 - Coming soon
