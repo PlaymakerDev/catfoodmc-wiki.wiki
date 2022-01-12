@@ -17,12 +17,12 @@
 ![](https://cdn.discordapp.com/attachments/876928944409018498/876931074125623386/unknown.png)
 
 ### Appendix
-
+```
 1. ชื่อ username ของเรา
 1. เวอร์ชั่นของตัวเกม
 1. ปุ่มลงหรือเริ่มเกม
 1. ปุ่มตั้งต่า launcher
-
+```
 ### Installed Directory
 
 ก่อนหน้านั้น เผื่อไว้ก่อน ในกรณีที่ไม่รู้ว่าลง Minecraft ไว้ที่ directory ไหน
