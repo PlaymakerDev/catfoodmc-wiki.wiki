@@ -9,7 +9,9 @@
 * ถ้าโหลดตัวปกติหรือ 32-bit ตัว java หรือตัวเกมจะ fixed ค่า ram ไว้ที่ 1 GB
 * หลังจากลง java ก็โหดลแล้วลงตัว TLauncher ได้เลย
 
-[File Upload Here]
+### Download Minecraft Launcher
+* ID แท้ [คลิ้กที่นี่](https://www.minecraft.net/en-us/download)
+* ID ไม่แท้ [คลิ้กที่นี่](https://mc-launcher.com/special/minecraft)
 
 หลังโหลด java กับรันตัว TLauncher แล้วจะขึ้นหน้าตาแบบนี้มา
 
