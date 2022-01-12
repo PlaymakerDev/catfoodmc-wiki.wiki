@@ -3,5 +3,5 @@
 - [[Download and Installation]]
 - [[Plugins]]
 # Server Resource
-- Basic Commands
+- [[Basic Commands]]
 - Coming soon
