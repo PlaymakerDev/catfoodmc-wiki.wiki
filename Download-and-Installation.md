@@ -1,3 +1,5 @@
+### Instruction
+
 * แนะนำให้รันตัวเกมผ่าน TLauncher ครับ แต่ก่อนหน้านั้น 
 * ต้องผ่านการลง java ก่อน ซึ่งเข้าไปโหลดได้ที่ https://www.java.com/en/download/manual.jsp
 
@@ -6,3 +8,33 @@
 * แนะนำให้โหลดตัว Windows Offline (64-bit) 
 * ถ้าโหลดตัวปกติหรือ 32-bit ตัว java หรือตัวเกมจะ fixed ค่า ram ไว้ที่ 1 GB
 * หลังจากลง java ก็โหดลแล้วลงตัว TLauncher ได้เลย
+
+[File Upload Here]
+
+หลังโหลด java กับรันตัว TLauncher แล้วจะขึ้นหน้าตาแบบนี้มา
+
+![](https://cdn.discordapp.com/attachments/876928944409018498/876930661229948968/unknown.png)
+![](https://cdn.discordapp.com/attachments/876928944409018498/876931074125623386/unknown.png)
+
+### Appendix
+
+1. ชื่อ username ของเรา
+1. เวอร์ชั่นของตัวเกม
+1. ปุ่มลงหรือเริ่มเกม
+1. ปุ่มตั้งต่า launcher
+
+### Installed Directory
+
+ก่อนหน้านั้น เผื่อไว้ก่อน ในกรณีที่ไม่รู้ว่าลง Minecraft ไว้ที่ directory ไหน
+
+![](https://cdn.discordapp.com/attachments/876928944409018498/876932323822669824/unknown.png)
+
+กดปุ่ม window startup ที่ taskbar แล้วเขียนว่า **%appdata%**
+
+![](https://cdn.discordapp.com/attachments/876928944409018498/876932505138257942/unknown.png)
+![](https://cdn.discordapp.com/attachments/876928944409018498/876932607730909225/unknown.png)
+
+### If you can see
+
+* ถ้ามี .minecraft ตามรูปคือ... เย่ คุณผ่านแล้ว
+* minecraft ลงไว้ที่ default นั่นเอง
