@@ -38,3 +38,31 @@
 
 * ถ้ามี .minecraft ตามรูปคือ... เย่ คุณผ่านแล้ว
 * minecraft ลงไว้ที่ default นั่นเอง
+
+### TLauncher Configuration
+
+Remark: สำหรับใช้ ID ไม่แท้เล่นครับ ถ้าใช้ ID แท้เล่น สามารถข้ามขั้นตอนนี้ได้ครับ
+
+ก่อนเข้า launcher อย่าลืมปิด skin กับ suggest server ใน setting ด้วยนะ เพื่อไม่ให้เกิดปัญหาภายหลัง
+
+![](https://cdn.discordapp.com/attachments/876928944409018498/876935613352386570/unknown.png)
+
+กดปุ่มตั้งค่า launcher แล้วเลือก Launcher & game preferences
+
+![](https://cdn.discordapp.com/attachments/876928944409018498/876935818428682330/unknown.png)
+
+จะขึ้นหน้าต่างมาประมาณนี้
+
+![](https://cdn.discordapp.com/attachments/876928944409018498/876935976973398106/unknown.png)
+
+memory allocation แนะนำว่าปรับให้เกิน 4 GB (4000 MB) เป็นขึ้นต่ำ ถ้าค่อนข้างแนะนำเลยให้ปรับเป็น 7-8 GB (7000-8000 MB) ครับ
+
+![](https://cdn.discordapp.com/attachments/876928944409018498/876936347200397322/unknown.png)
+
+ส่วน other สองช่องนี้ต้องไม่มีเครื่องหมายติ้กถูก
+
+![](https://cdn.discordapp.com/attachments/876928944409018498/876936500263145482/unknown.png)
+
+จากนั้นกดเซฟได้เลย
+เสร็จครับ
+
