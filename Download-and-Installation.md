@@ -16,13 +16,13 @@
 ![](https://cdn.discordapp.com/attachments/876928944409018498/876930661229948968/unknown.png)
 ![](https://cdn.discordapp.com/attachments/876928944409018498/876931074125623386/unknown.png)
 
-### Appendix
 ```
 1. ชื่อ username ของเรา
 1. เวอร์ชั่นของตัวเกม
 1. ปุ่มลงหรือเริ่มเกม
 1. ปุ่มตั้งต่า launcher
 ```
+
 ### Installed Directory
 
 ก่อนหน้านั้น เผื่อไว้ก่อน ในกรณีที่ไม่รู้ว่าลง Minecraft ไว้ที่ directory ไหน
@@ -40,8 +40,6 @@
 * minecraft ลงไว้ที่ default นั่นเอง
 
 ### TLauncher Configuration
-
-Remark: สำหรับใช้ ID ไม่แท้เล่นครับ ถ้าใช้ ID แท้เล่น สามารถข้ามขั้นตอนนี้ได้ครับ
 
 ก่อนเข้า launcher อย่าลืมปิด skin กับ suggest server ใน setting ด้วยนะ เพื่อไม่ให้เกิดปัญหาภายหลัง
 
@@ -65,4 +63,6 @@ memory allocation แนะนำว่าปรับให้เกิน 4 GB
 
 จากนั้นกดเซฟได้เลย
 เสร็จครับ
+
+Remark: สำหรับใช้ ID ไม่แท้เล่นครับ ถ้าใช้ ID แท้เล่น สามารถข้ามขั้นตอนนี้ได้ครับ
 
