@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/909339128372527176/930760797477564476/received_315468266693722-removebg-preview.png)
+© COPYRIGHT 2022 ALL RIGHTS RESERVED
