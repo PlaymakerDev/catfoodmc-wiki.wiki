@@ -7,7 +7,8 @@
 
 * แนะนำให้โหลดตัว Windows Offline (64-bit) 
 * ถ้าโหลดตัวปกติหรือ 32-bit ตัว java หรือตัวเกมจะ fixed ค่า ram ไว้ที่ 1 GB
-* หลังจากลง java ก็โหดลแล้วลงตัว TLauncher ได้เลย
+* หลังจากลง java แล้ว ก็โหลด TLauncher ได้เลย
+* **สำหรับผู้เล่น ID แท้ สามารถโหลด launcher จากเว็บไซต์ของ Minecraft Official ได้เลย**
 
 ### Download Minecraft Launcher
 * ID แท้ [คลิ้กที่นี่](https://www.minecraft.net/en-us/download)
